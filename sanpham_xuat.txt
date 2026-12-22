@@ -1,0 +1,100 @@
+sp098|Bong den LED 9W|39000
+sp099|Day cap sac USB-C 1m|65000
+sp001|gao st25 cao cap loai 1|150000
+sp003|Gao ST25 tui 5kg|135000
+sp050|Sa te tom cay 180g|22000
+sp004|Nuoc suoi Aquafina 500ml|6000
+sp051|Dau me thom 250ml|46000
+sp005|Banh quy Cosy Marie|24000
+sp052|Giam gao len men 500ml|18000
+sp006|Ca phe lon Birdy den|14000
+sp053|Nuoc tuong Maggi 700ml|31000
+sp007|Tra xanh 0 Do chai 500ml|10000
+sp054|Bot chien gion Aji-Quick 150g|11500
+sp008|Dau an Tuong An 1L|48000
+sp055|Bot canh hai chau 190g|8000
+sp009|Nuoc mam Nam Ngu 500ml|38000
+sp056|Tieu den xay 100g|33000
+sp057|Hat dieu rang muoi 250g|78000
+sp058|Dau phong rang toi ot 200g|26000
+sp059|Banh pia Soc Trang 400g|58000
+sp010|Duong cat trang 1kg|26000
+sp011|Muoi iot tinh 500g|6500
+sp012|Bot ngot Ajinomoto 454g|39000
+sp013|Hat nem Knorr thit heo 400g|36000
+sp060|Banh chocopie Orion hop 12 cai|52000
+sp014|Tuong ot Chin-su 250g|15000
+sp061|Sua ong tho dac co duong|23500
+sp015|Tuong ca Cholimex 270g|16000
+sp062|Cafe hoa tan G7 hop 16 goi|56000
+sp016|Xuc xich CP tiem 500g|42000
+sp063|Tra lipton tui loc 25 goi|37000
+sp017|Trung ga tuoi vi 10 qua|31000
+sp064|Mat ong rung nguyen chat 500ml|165000
+sp018|Banh mi sandwich Kinh Do|22000
+sp065|Chao tuoi Cay Thi thit bam|17500
+sp019|Pho mai con bo cuoi 8 mieng|35000
+sp066|Thit heo xay mat 500g|68000
+sp067|Suon non heo 500g|89000
+sp068|Uc ga phi le 500g|49000
+sp069|Ca thu cat khuc 500g|95000
+sp100|So tay lo xo A5|21000
+sp102|milo sua tuoi|9000
+sp020|Sua chua uong Probi 65ml|33000
+sp021|Nuoc tang luc Redbull|12000
+sp022|Coca Cola lon 330ml|9500
+sp023|Pepsi lon 330ml|9500
+sp070|Tom su tuoi 500g|125000
+sp024|7Up lon 330ml|9500
+sp071|Rau cai ngot bo 500g|14000
+sp025|Mirinda cam lon 330ml|9500
+sp072|Ca chua do 500g|16000
+sp026|Tra o long Tea Plus 455ml|11000
+sp073|Khoai tay Da Lat 1kg|28000
+sp027|Nuoc cam ep Twister 455ml|12500
+sp074|Hanh tay 500g|19000
+sp028|Sua hat TH True Nut 180ml|13500
+sp075|Dua leo tuoi 500g|15000
+sp029|Banh gao One One 150g|25000
+sp076|Chanh khong hat 500g|17000
+sp077|Ot hiem tuoi 100g|9000
+sp078|Gung tuoi 200g|11000
+sp079|Xa tuoi 100g|6000
+sp030|Snack Oishi tom cay|7000
+sp031|Keo gum Cool Air|12000
+sp032|Socola KitKat 4 finger|18000
+sp033|Kem danh rang P/S 180g|28000
+sp080|Hanh la va ngo ri 100g|8000
+sp034|Ban chai danh rang Colgate|21000
+sp081|Tao Envy nhap khau 500g|85000
+sp035|Dau goi Clear bac ha 630g|145000
+sp082|Cam canh ngot 1kg|44000
+sp036|Sua tam Lifebuoy 800g|138000
+sp083|Chuoi gia Huong 1 nai|24000
+sp037|Xa phong cuc Lux 80g|14000
+sp084|Dua hau ruot do 1 trai|36000
+sp038|Nuoc rua chen Sunlight 750ml|29000
+sp085|Xoai cat Hoa Loc 1kg|62000
+sp039|Nuoc giat Omo Matic 2.7kg|132000
+sp086|Binh giu nhiet Lock&Lock 500ml|185000
+sp087|Hop dung thuc an thuy tinh|72000
+sp088|Thot nhua khang khuan|49000
+sp089|Dao lam bep inox|55000
+sp040|Nuoc xa vai Comfort 1.8L|98000
+sp041|Giay ve sinh Pulppy 10 cuon|54000
+sp042|Khan giay rut Bless You|19000
+sp043|Bong tam nguoi lon 100 que|15000
+sp090|Keo cat da nang|32000
+sp044|Bim Bim khoai tay Lay's|16000
+sp091|Bat lua gas mini|7000
+sp045|Mi Omachi xot bo ham|9000
+sp092|Nhang muoi Jumbo hop 30 khoanh|25000
+sp046|Mien Dong Phu Huong|23000
+sp093|Binh xit con trung Raid 600ml|67000
+sp047|Banh trang phoi suong 500g|34000
+sp094|Giay bac boc thuc an|38000
+sp048|Hanh phi kho hu 200g|27000
+sp095|Mang boc thuc pham 30cm|2700
+sp049|Toi phi vang 200g|29000
+sp096|Tui rac tu huy sinh hoc 3 cuon|34000
+sp097|Pin AA Alkaline 2 vien|22000
